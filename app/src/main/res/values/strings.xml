@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Daftar Tugas</string>
+    
+    <!-- Main Screen -->
+    <string name="task_list_title">Daftar Tugas</string>
+    <string name="sort_label">Urutkan berdasarkan:</string>
+    <string name="sort_by_deadline">Deadline</string>
+    <string name="sort_by_status">Status</string>
+    <string name="show_completed_only">Tampilkan hanya yang selesai</string>
+    
+    <!-- Add Task Dialog -->
+    <string name="add_task_title">Tambah Tugas Baru</string>
+    <string name="task_title_label">Judul Tugas *</string>
+    <string name="task_description_label">Deskripsi (Opsional)</string>
+    <string name="deadline_label">Deadline</string>
+    <string name="date_label">Tanggal</string>
+    <string name="time_label">Waktu</string>
+    <string name="time_picker_title">Pilih Waktu</string>
+    <string name="hour_label">Jam</string>
+    <string name="minute_label">Menit</string>
+    
+    <!-- Buttons -->
+    <string name="button_save">Simpan</string>
+    <string name="button_cancel">Batal</string>
+    <string name="button_ok">OK</string>
+    <string name="button_close">Tutup</string>
+    <string name="button_delete">Hapus</string>
+    <string name="button_add">Tambah</string>
+    
+    <!-- Empty State -->
+    <string name="empty_state_title">Tidak ada tugas</string>
+    <string name="empty_state_message">Tekan tombol \'+\' untuk menambahkan tugas baru</string>
+    
+    <!-- Error Messages -->
+    <string name="error_title_empty">Judul tugas tidak boleh kosong</string>
+    <string name="error_add_task">Gagal menambahkan tugas: %s</string>
+    <string name="error_update_task">Gagal memperbarui tugas: %s</string>
+    <string name="error_delete_task">Gagal menghapus tugas: %s</string>
+</resources>
